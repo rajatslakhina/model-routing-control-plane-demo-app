@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		744D53F23D58886141AC8E69 /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D8BC091337E8E3D695D997 /* DemoApp.swift */; };
+		BEBE9C8AB01BA7DF35C514F1 /* RoutingPlane in Frameworks */ = {isa = PBXBuildFile; productRef = 7429C0ABD4B8E3AB1362E4A5 /* RoutingPlane */; };
+		F8BC31C0A8E0A8986E259EB7 /* RoutingPlaneUI in Frameworks */ = {isa = PBXBuildFile; productRef = 6AD44CFF6E8C607B4A20CA82 /* RoutingPlaneUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C5D8BC091337E8E3D695D997 /* DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoApp.swift; sourceTree = "<group>"; };
+		F36B7290127F91A4E71DB494 /* Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30D120F6434E93F58214A1CF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEBE9C8AB01BA7DF35C514F1 /* RoutingPlane in Frameworks */,
+				F8BC31C0A8E0A8986E259EB7 /* RoutingPlaneUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C4BB32395E0C07BB9F1E6D4B = {
+			isa = PBXGroup;
+			children = (
+				52AE768966D62EF7114FAB8F /* Demo */,
+				F4F2C813F561D6CD382C848E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		52AE768966D62EF7114FAB8F /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				C5D8BC091337E8E3D695D997 /* DemoApp.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		F4F2C813F561D6CD382C848E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F36B7290127F91A4E71DB494 /* Demo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		518D891579A640DFF1426A6C /* Demo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7B946AD64B8A026BF432B292 /* Build configuration list for PBXNativeTarget "Demo" */;
+			buildPhases = (
+				DFC4C4E6A46BA92DEBFC98C9 /* Sources */,
+				30D120F6434E93F58214A1CF /* Frameworks */,
+				47A11BB6687EC00F6BFC5248 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Demo;
+			packageProductDependencies = (
+				7429C0ABD4B8E3AB1362E4A5 /* RoutingPlane */,
+				6AD44CFF6E8C607B4A20CA82 /* RoutingPlaneUI */,
+			);
+			productName = Demo;
+			productReference = F36B7290127F91A4E71DB494 /* Demo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33C348FCCDA2EBEA00F1C71B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					518D891579A640DFF1426A6C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = D2773AF94CF39B30FD4E0F12 /* Build configuration list for PBXProject "Demo" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C4BB32395E0C07BB9F1E6D4B;
+			packageReferences = (
+				94A9ED0C2B2A72C9146DE5D6 /* XCRemoteSwiftPackageReference "model-routing-control-plane-kit" */,
+			);
+			productRefGroup = F4F2C813F561D6CD382C848E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				518D891579A640DFF1426A6C /* Demo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		47A11BB6687EC00F6BFC5248 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DFC4C4E6A46BA92DEBFC98C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				744D53F23D58886141AC8E69 /* DemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3B1D2401F8BF44017DEF41FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F1A583E1F93A5DBC5A6E8F48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F21D85D8F73A70BF078F600A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = RoutingPlane;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rajatlakhina.RoutingPlaneDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		336DCD2438400E39AED2F73E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = RoutingPlane;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rajatlakhina.RoutingPlaneDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D2773AF94CF39B30FD4E0F12 /* Build configuration list for PBXProject "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B1D2401F8BF44017DEF41FC /* Debug */,
+				F1A583E1F93A5DBC5A6E8F48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7B946AD64B8A026BF432B292 /* Build configuration list for PBXNativeTarget "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F21D85D8F73A70BF078F600A /* Debug */,
+				336DCD2438400E39AED2F73E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		94A9ED0C2B2A72C9146DE5D6 /* XCRemoteSwiftPackageReference "model-routing-control-plane-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/rajatslakhina/model-routing-control-plane-kit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7429C0ABD4B8E3AB1362E4A5 /* RoutingPlane */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 94A9ED0C2B2A72C9146DE5D6 /* XCRemoteSwiftPackageReference "model-routing-control-plane-kit" */;
+			productName = RoutingPlane;
+		};
+		6AD44CFF6E8C607B4A20CA82 /* RoutingPlaneUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 94A9ED0C2B2A72C9146DE5D6 /* XCRemoteSwiftPackageReference "model-routing-control-plane-kit" */;
+			productName = RoutingPlaneUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 33C348FCCDA2EBEA00F1C71B /* Project object */;
+}

@@ -1,0 +1,15 @@
+{
+  "originHash" : "0a6389695ed16093dd56f5e5143f23b379d327470ae8b248f8edc04950a699ba",
+  "pins" : [
+    {
+      "identity" : "model-routing-control-plane-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rajatslakhina/model-routing-control-plane-kit.git",
+      "state" : {
+        "revision" : "e08a6b82e6d7b703bdb50d87b0dca13144440154",
+        "version" : "2.0.7"
+      }
+    }
+  ],
+  "version" : 3
+}
