@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rajatslakhina/model-routing-control-plane-kit.git",
       "state" : {
-        "revision" : "492f32028e6c55eccd7eecccb1c0217ea1a64d43",
-        "version" : "2.1.0"
+        "revision" : "f028c507d5a464b742cf7867f7b7b5792ac8a843",
+        "version" : "2.1.1"
       }
     }
   ],

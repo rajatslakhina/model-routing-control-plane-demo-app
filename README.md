@@ -8,7 +8,7 @@
 |---|---|---|
 | <img src="Demo/Screenshots/replay.png" width="260" alt="Replay screen: control plane serves 6 of 6 requests while hard-coded model IDs serve 0 of 2"> | <img src="Demo/Screenshots/table.png" width="260" alt="Signed table screen: v2 accepted, a tampered v3 and a replayed v1 rejected"> | <img src="Demo/Screenshots/pinning.png" width="260" alt="Pinning screen: conversation A keeps claude-sonnet-5-5 after the primary changes, and moves only when it is removed"> |
 
-Screenshots from an iOS 27.2 Simulator (iPhone 17 Pro), captured headlessly with `simctl` from the build that resolved the library's v2.1.0 tag from GitHub.
+Screenshots from an iOS 27.2 Simulator (iPhone 17 Pro), captured headlessly with `simctl` from the build that resolved the library's v2.1.1 tag from GitHub.
 
 ## Why this matters
 
@@ -50,7 +50,7 @@ Each tab runs its scenario the first time it appears; **Run again** repeats it. 
 
 ## Verification
 
-- **Ran on a Simulator:** built with `xcodebuild` against the library's v2.1.0 tag, resolved from GitHub with a clean derived-data folder, installed on a freshly created iPhone 17 Pro (iOS 27.2) simulator, and launched once per screen with `-screen`. The process was still alive 9 seconds after each launch, and the screenshots above are from those launches.
+- **Ran on a Simulator:** built with `xcodebuild` against the library's v2.1.1 tag, resolved from GitHub with a clean derived-data folder, installed on a freshly created iPhone 17 Pro (iOS 27.2) simulator, and launched once per screen with `-screen`. The process was still alive 9 seconds after each launch, and the screenshots above are from those launches.
 - **CI** (see the [Actions tab](https://github.com/rajatslakhina/model-routing-control-plane-demo-app/actions)) runs on GitHub's `macos-15` runner. It resolves the package from GitHub with `xcodebuild -resolvePackageDependencies`, then builds the app for `generic/platform=iOS Simulator`. CI builds the app; it does not launch it.
 - The library's own tests (XCTest, including the 30 Nov replay as a unit test) run in the [library repo's CI](https://github.com/rajatslakhina/model-routing-control-plane-kit/actions).
 
